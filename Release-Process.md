@@ -1,6 +1,6 @@
 # Design Principles #
 * We use an adapted [Git Flow](https://www.gitkraken.com/learn/git/git-flow) branching model
-* We use history rewriting based on `git rebase` and `git push --force`
+* We use history rewriting based on `git rebase` and `git push --force-with-lease`
 * Every team has their own `develop/*` branch to accumulate latest (none released) fixes or features
 * We use conventional commit messages
 
