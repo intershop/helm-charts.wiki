@@ -53,7 +53,7 @@ git rebase
 git checkout <your-feature-branch>
 git rebase develop/<your-team>
 <Resolve possible conflicts>
-git push --force
+git push --force-with-lease
 ```
 
 To rebase a team specific Develop with Main Branch you have to:
@@ -64,7 +64,7 @@ git rebase
 git checkout develop/<your-team>
 git rebase main
 <Resolve possible conflicts>
-git push --force
+git push --force-with-lease
 ```
 
 
