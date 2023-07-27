@@ -40,7 +40,7 @@ The `main` (or `master`) branch contains production ready code. It receives that
 
 The chart label is automatically detected when creating the pull request based on the changed paths. Please refer to [labeler.yml](https://github.com/jometzner/helm-charts/blob/main/.github/labeler.yml) to find the current configured mapping.
 
-The history of the main branch shall be readable and consistent. Therefore PRs could only merged via "Rebase and merge"-method. Features, Bug- and Hotfixes shall be always squashed into one explanatory commit before bringing them into the main/develop branch.
+The history of the main branch shall be readable and consistent. Therefore PRs could only be merged via "Rebase and merge"-method. Features, Bug- and Hotfixes shall be always squashed into one explanatory commit before bringing them into the main/develop branch.
 
 ## Rebasing ##
 
