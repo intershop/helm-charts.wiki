@@ -1,10 +1,11 @@
 # Design Principles #
 * We use an adapted [Git Flow](https://www.gitkraken.com/learn/git/git-flow) branching model
 * Every team has their own `develop/*` branch to accumulate latest (none released) fixes or features
-* For releasing we use an automated release process ([Create Release Branch](https://github.com/intershop/helm-charts/actions/workflows/release-branch.yml). Version a bumped recursively with bump2version during this process.
+* For releasing we use an automated process ([Create Release Branch](https://github.com/intershop/helm-charts/actions/workflows/release-branch.yml))
+* Versions are bumped either automatically or manually via [bump2version](https://github.com/c4urself/bump2version)
 * To keep the dev branches in sync with main we eighter:
-** the automated release process where a PRs are created for main -> develop/*
-** use history rewriting based on `git rebase` and `git push --force-with-lease` (see [Rebasing](#rebasing))
+* * the automated release process where a PRs are created for main -> develop/*
+* * use history rewriting based on `git rebase` and `git push --force-with-lease` (see [Rebasing](#rebasing))
 * Conventional commit messages are desired
 
 # Adaptions to Git Flow #
