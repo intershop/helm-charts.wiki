@@ -1,8 +1,11 @@
 # Design Principles #
 * We use an adapted [Git Flow](https://www.gitkraken.com/learn/git/git-flow) branching model
 * Every team has their own `develop/*` branch to accumulate latest (none released) fixes or features
-* For releasing we use an automated process ([Create Release Branch](https://github.com/intershop/helm-charts/actions/workflows/release-branch.yml)). This requires commits to be a informativ as possible. Please mark _MAJOR_-changes with `BREAKING_CHANGE` in the commit message. E.g. `feat(icm): ...` will get a _MINOR_-change and the rest will be _PATCH_.
-* Versions are bumped either automatically or manually via [bump2version](https://github.com/c4urself/bump2version) (except the iom-helm-chart)
+* For releasing we use an automated process ([Create Release Branch](https://github.com/intershop/helm-charts/actions/workflows/release-branch.yml)). This requires commit messages to be as informative as possible:
+  * _MAJOR_-changes should conain `BREAKING_CHANGE`
+  * e.g. `feat(icm): ...` will get a _MINOR_-change (`feat:` or `feat(...):`)
+  * and the rest will be _PATCH_
+* Versions are bumped either automatically or manually via [bump-my-version](https://github.com/callowayproject/bump-my-version) (except the iom-helm-chart)
 * To keep the develop branches in sync with main we either:
   * use the automated release process where a sync pull requests are created for main -> develop/*
   * use history rewriting based on `git rebase` and `git push --force-with-lease` (see [Rebasing](#rebasing))
