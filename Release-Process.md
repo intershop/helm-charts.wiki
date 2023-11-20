@@ -2,7 +2,7 @@
 * We use an adapted [Git Flow](https://www.gitkraken.com/learn/git/git-flow) branching model
 * Every team has their own `develop/*` branch to accumulate latest (none released) fixes or features
 * For releasing we use an automated process ([Create Release Branch](https://github.com/intershop/helm-charts/actions/workflows/release-branch.yml)). This requires commit messages to be as informative as possible:
-  * _MAJOR_-changes should conain `BREAKING_CHANGE`
+  * _MAJOR_-changes should contain `BREAKING_CHANGE`
   * e.g. `feat(icm): ...` will get a _MINOR_-change (`feat:` or `feat(...):`)
   * and the rest will be _PATCH_
 * Versions are bumped either automatically or manually via [bump-my-version](https://github.com/callowayproject/bump-my-version) (except the iom-helm-chart)
