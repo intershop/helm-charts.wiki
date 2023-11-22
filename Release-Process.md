@@ -29,7 +29,7 @@ We use the same meaning of _feature branch_ as Git Flow has established it excep
 ![select target branch](https://github.com/jometzner/helm-charts/wiki/images/new_pr_description.png)
 5. Please select a person to review changes introduced by your PR
 6. Before merging make sure that the base of your branch is still an existing commit in your designated target branch. Have a look in **chapter "Rebasing"** for details on how to execute that.
-7. Once the reviewer approved the changes you're free to merge into the designated `develop/<your-team>` branch. Select `Rebase and merge` or `Squash and merge` depending on your flavor to retain your feature branch commits or to squash them into one commit.
+7. Once the reviewer approved the changes you're free to merge into the designated `develop/<your-team>` branch. Select `Rebase and merge` or `Squash and merge` depending on your flavor to retain your feature branch commits or to squash them into one commit. **ATTENTION!**: Each commit shall follow the rules of our defined [contribution guideline](https://github.com/intershop/helm-charts/blob/main/CONTRIBUTING.md).
 
 ## Main Branch ##
 
